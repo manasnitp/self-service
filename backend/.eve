@@ -1,0 +1,34 @@
+# Flask Configuration
+FLASK_APP=app.py
+FLASK_ENV=production
+SECRET_KEY=your-secret-key-change-this-in-production
+JWT_SECRET_KEY=your-jwt-secret-key-change-this-in-production
+
+# Database Configuration
+DATABASE_URL=postgresql://postgres:postgres@db:5432/software_portal
+SQLALCHEMY_TRACK_MODIFICATIONS=False
+
+# File Storage
+UPLOAD_FOLDER=/app/storage/software
+MAX_CONTENT_LENGTH=5368709120
+ALLOWED_EXTENSIONS=exe,msi,zip,dmg,pkg,deb,rpm
+
+# Security
+JWT_ACCESS_TOKEN_EXPIRES=3600
+JWT_REFRESH_TOKEN_EXPIRES=2592000
+BCRYPT_LOG_ROUNDS=12
+
+# CORS
+CORS_ORIGINS=http://localhost,http://localhost:3000,http://localhost:5173
+
+# Admin Setup
+ADMIN_EMAIL=admin@company.com
+ADMIN_PASSWORD=change-this-password
+
+# Rate Limiting
+RATE_LIMIT_ENABLED=True
+RATE_LIMIT_PER_MINUTE=60
+
+# Logging
+LOG_LEVEL=INFO
+LOG_FILE=/app/logs/app.log
